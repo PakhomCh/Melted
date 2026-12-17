@@ -11,27 +11,11 @@
   "MELTED-LOCOMOTOR_MOTION_POWER.smartDescription": "At the start of your turn, gain {Amount} [gold]steam[/gold].",
   "MELTED-LOCOMOTOR_MOTION_POWER.title": "Locomotor Motion",
 
-  "MELTED-ALTURUM_INVOCATION_POWER.description": "",
-  "MELTED-ALTURUM_INVOCATION_POWER.smartDescription": "Alturum is an option for your next invocation.",
-  "MELTED-ALTURUM_INVOCATION_POWER.title": "Alturum Invocation",
-
-  "MELTED-BAKKALA_INVOCATION_POWER.description": "",
-  "MELTED-BAKKALA_INVOCATION_POWER.smartDescription": "Bakkala is an option for your next invocation.",
-  "MELTED-BAKKALA_INVOCATION_POWER.title": "Bakkala Invocation",
-
-  "MELTED-CAYARI_INVOCATION_POWER.description": "",
-  "MELTED-CAYARI_INVOCATION_POWER.smartDescription": "Cayari is an option for your next invocation.",
-  "MELTED-CAYARI_INVOCATION_POWER.title": "Cayari Invocation",
-
-  "MELTED-DOVOKA_INVOCATION_POWER.description": "",
-  "MELTED-DOVOKA_INVOCATION_POWER.smartDescription": "Dovoka is an option for your next invocation.",
-  "MELTED-DOVOKA_INVOCATION_POWER.title": "Dovoka Invocation",
-
-  "MELTED-EOX_INVOCATION_POWER.description": "",
-  "MELTED-EOX_INVOCATION_POWER.smartDescription": "Eox is an option for your next invocation.",
-  "MELTED-EOX_INVOCATION_POWER.title": "Eox Invocation",
-
   "MELTED-CURSED_GLIMPSE_POWER.description": "",
   "MELTED-CURSED_GLIMPSE_POWER.smartDescription": "Next card you play this turn is put on top of your [gold]Draw pile[/gold].",
-  "MELTED-CURSED_GLIMPSE_POWER.title": "Cursed Glimpse"
+  "MELTED-CURSED_GLIMPSE_POWER.title": "Cursed Glimpse",
+  
+  "MELTED-CIRIZITE_SPEAR_POWER.description": "",
+  "MELTED-CIRIZITE_SPEAR_POWER.smartDescription": "All Cirizite Spears deal more damage{CiriziteSpearPower:diff()} to this enemy.",
+  "MELTED-CIRIZITE_SPEAR_POWER.title": "Cirizite Wound"
 }

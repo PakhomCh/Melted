@@ -18,7 +18,7 @@ using MegaCrit.Sts2.Core.Entities.Creatures;
 namespace Melted.MeltedCode.Cards
 {
 	
-public class CollectAirMelted() : MeltedAttunableCard(1, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy)
+    public class CollectAirMelted() : MeltedAttunableCard(1, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy)
 	{
 		protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8, ValueProp.Move), new AttunementCurrentVar(0), new AttunementRequiredVar(2)];
 		protected override void OnUpgrade()

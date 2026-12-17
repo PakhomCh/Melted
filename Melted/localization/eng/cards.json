@@ -51,21 +51,9 @@
   "MELTED-ALLOYED_FISTS_MELTED.description": "Deal {Damage:diff()} damage.\nCosts {energyPrefix:energyIcons(1)} less for each [gold]Unplayable[/gold] card created this combat.",
   "MELTED-ALLOYED_FISTS_MELTED.title": "Alloyed Fists",
 
-  "MELTED-ALTURUM_INVOCATION_MELTED.description": "Gain {Downside:diff()} [gold]Frail[/gold].\nApply {Power:diff()} [gold]Vulnerable[/gold] to ALL enemies.",
-  "MELTED-ALTURUM_INVOCATION_MELTED.title": "Alturum Invocation",
-
-  "MELTED-BAKKALA_INVOCATION_MELTED.description": "Gain {Downside:diff()} [gold]Weak[/gold] and {Power:diff()} [gold]Dexterity[/gold] this turn.",
-  "MELTED-BAKKALA_INVOCATION_MELTED.title": "Bakkala Invocation",
-
-  "MELTED-CAYARI_INVOCATION_MELTED.description": "Shuffle {Downside:diff()} [gold]Trauma[/gold] into your [gold]Draw pile[/gold].\nAdd [gold]Replay[/gold] to a random card in your [gold]Hand[/gold].",
-  "MELTED-CAYARI_INVOCATION_MELTED.title": "Cayari Invocation",
-
-  "MELTED-DOVOKA_INVOCATION_MELTED.description": "Lose {Downside:energyIcons()}.\nDraw {Draw:diff()} cards.",
-  "MELTED-DOVOKA_INVOCATION_MELTED.title": "Dovoka Invocation",
-
-  "MELTED-EOX_INVOCATION_MELTED.description": "Discard {Downside:diff()} card.\nGain {Energy:energyIcons()}.",
-  "MELTED-EOX_INVOCATION_MELTED.title": "Eox Invocation",
-
   "MELTED-CURSED_GLIMPSE_MELTED.description": "[gold]Invoke Alturum[/gold] and [gold]Bakkala[/gold].\nNext card you play this turn is put on top of your [gold]Draw pile[/gold].",
-  "MELTED-CURSED_GLIMPSE_MELTED.title": "Cursed Glimpse"
+  "MELTED-CURSED_GLIMPSE_MELTED.title": "Cursed Glimpse", 
+    
+  "MELTED-CIRIZITE_SPEAR_MELTED.description": "",
+  "MELTED-CIRIZITE_SPEAR_MELTED.title": "CiriziteSpearMelted"
 }

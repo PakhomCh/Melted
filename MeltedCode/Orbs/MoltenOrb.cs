@@ -66,7 +66,7 @@ namespace Melted.MeltedCode.Orbs
 
         public override async Task<IEnumerable<Creature>> Evoke(PlayerChoiceContext playerChoiceContext)
         {
-            await CardPileCmd.AddGeneratedCardToCombat(base.CombatState.CreateCard<StrikeMelted>(base.Owner), PileType.Hand, base.Owner);
+            await CardPileCmd.AddGeneratedCardToCombat(base.CombatState.CreateCard<CiriziteSpearMelted>(base.Owner), PileType.Hand, base.Owner);
             await Cmd.Wait(0.5f);
             return (IEnumerable<Creature>) this.Owner.Creature;
         }
