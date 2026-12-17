@@ -1,0 +1,37 @@
+{
+  "MELTED-STEAM_POWER.description": "a",
+  "MELTED-STEAM_POWER.smartDescription": "b",
+  "MELTED-STEAM_POWER.title": "Steam",
+
+  "MELTED-FRACTURED_HULL_POWER.description": "At the start of next turn, lose {FracturedHullPower:diff()} [gold]thorns[/gold].",
+  "MELTED-FRACTURED_HULL_POWER.smartDescription": "At the start of next turn, lose {FracturedHullPower:diff()} [gold]thorns[/gold].",
+  "MELTED-FRACTURED_HULL_POWER.title": "Fractured Hull",
+
+  "MELTED-LOCOMOTOR_MOTION_POWER.description": "At the start of your turn, gain {Amount} [gold]steam[/gold].",
+  "MELTED-LOCOMOTOR_MOTION_POWER.smartDescription": "At the start of your turn, gain {Amount} [gold]steam[/gold].",
+  "MELTED-LOCOMOTOR_MOTION_POWER.title": "Locomotor Motion",
+
+  "MELTED-ALTURUM_INVOCATION_POWER.description": "",
+  "MELTED-ALTURUM_INVOCATION_POWER.smartDescription": "Alturum is an option for your next invocation.",
+  "MELTED-ALTURUM_INVOCATION_POWER.title": "Alturum Invocation",
+
+  "MELTED-BAKKALA_INVOCATION_POWER.description": "",
+  "MELTED-BAKKALA_INVOCATION_POWER.smartDescription": "Bakkala is an option for your next invocation.",
+  "MELTED-BAKKALA_INVOCATION_POWER.title": "Bakkala Invocation",
+
+  "MELTED-CAYARI_INVOCATION_POWER.description": "",
+  "MELTED-CAYARI_INVOCATION_POWER.smartDescription": "Cayari is an option for your next invocation.",
+  "MELTED-CAYARI_INVOCATION_POWER.title": "Cayari Invocation",
+
+  "MELTED-DOVOKA_INVOCATION_POWER.description": "",
+  "MELTED-DOVOKA_INVOCATION_POWER.smartDescription": "Dovoka is an option for your next invocation.",
+  "MELTED-DOVOKA_INVOCATION_POWER.title": "Dovoka Invocation",
+
+  "MELTED-EOX_INVOCATION_POWER.description": "",
+  "MELTED-EOX_INVOCATION_POWER.smartDescription": "Eox is an option for your next invocation.",
+  "MELTED-EOX_INVOCATION_POWER.title": "Eox Invocation",
+
+  "MELTED-CURSED_GLIMPSE_POWER.description": "",
+  "MELTED-CURSED_GLIMPSE_POWER.smartDescription": "Next card you play this turn is put on top of your [gold]Draw pile[/gold].",
+  "MELTED-CURSED_GLIMPSE_POWER.title": "Cursed Glimpse"
+}

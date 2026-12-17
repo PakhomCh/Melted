@@ -1,0 +1,22 @@
+{
+
+  "MELTED-MELTED.aromaPrinciple": "Lore",
+  "MELTED-MELTED.banter.alive.endTurnPing": "Co-op hurry up end turn ping message",
+  "MELTED-MELTED.banter.dead.endTurnPing": "...",
+  "MELTED-MELTED.cardsModifierDescription": "__ cards will now appear in rewards and shops.",
+  "MELTED-MELTED.cardsModifierTitle": "__ Cards",
+  "MELTED-MELTED.description": "Character Selection\nScreen Description",
+  "MELTED-MELTED.eventDeathPrevention": "Co-op survival line",
+  "MELTED-MELTED.goldMonologue": "Line spoken when obtaining a large amount of gold",
+  "MELTED-MELTED.possessiveAdjective": "his/her/its",
+  "MELTED-MELTED.pronounObject": "him/her/it",
+  "MELTED-MELTED.pronounPossessive": "his/hers/its",
+  "MELTED-MELTED.pronounSubject": "he/she/it",
+  "MELTED-MELTED.title": "The Melted",
+  "MELTED-MELTED.titleObject": "The Melted",
+  "THE_ARCHITECT.talk.MELTED-MELTED.0-0r.char": "I am angry at the architect",
+  "THE_ARCHITECT.talk.MELTED-MELTED.0-0r.next": "Continue",
+  "THE_ARCHITECT.talk.MELTED-MELTED.0-1r.ancient": "You die",
+  "THE_ARCHITECT.talk.MELTED-MELTED.0-attack": "Both"
+  
+}

@@ -1,0 +1,71 @@
+{
+  
+  "MELTED-STRIKE_MELTED.description": "Deal {Damage:diff()} damage.",
+  "MELTED-STRIKE_MELTED.title": "Strike",
+
+  "MELTED-DEFEND_MELTED.description": "Gain {Block:diff()} [gold]block[/gold].",
+  "MELTED-DEFEND_MELTED.title": "Defend",
+
+  "MELTED-MOLTEN_SHELL_MELTED.description": "At the end of turn, if this card is in your [gold]hand[/gold], gain {Block:diff()} [gold]block[/gold] and deal {Damage:diff()} damage to a random enemy.",
+  "MELTED-MOLTEN_SHELL_MELTED.title": "Molten Shell",
+
+  "MELTED-COLLECT_AIR_MELTED.description": "Deal {Damage:diff()} damage.\n[gold]Attunement[/gold] {AttunementRequired:diff()}: Gain twice that much [gold]steam[/gold].",
+  "MELTED-COLLECT_AIR_MELTED.title": "Collect Air", 
+
+  "MELTED-FRACTURED_HULL_MELTED.description": "Gain {Block:diff()} [gold]block[/gold].\nGain {FracturedHullPower:diff()} [gold]thorns[/gold] this turn.",
+  "MELTED-FRACTURED_HULL_MELTED.title": "Fractured Hull",
+
+  "MELTED-STEAMING_AIR_MELTED.description": "Deal {Damage:diff()} damage to ALL enemies.\nGain {Steam:diff()} [gold]steam[/gold].",
+  "MELTED-STEAMING_AIR_MELTED.title": "Steaming Air",
+
+  "MELTED-MERGED_PLATING_MELTED.description": "Gain {Block:diff()} [gold]block[/gold].\nDraw an [gold]unplayable[/gold] card.",
+  "MELTED-MERGED_PLATING_MELTED.title": "Merged Plating",
+
+  "MELTED-MELTING_TOUCH_MELTED.description": "Deal {Damage:diff()} damage.\nDraw an [gold]unplayable[/gold] card.",
+  "MELTED-MELTING_TOUCH_MELTED.title": "Melting Touch",
+
+	"MELTED-WALL_OF_STEAM_MELTED.description": "Gain {Block:diff()} [gold]block[/gold], then gain twice that much [gold]steam[/gold].",
+  "MELTED-WALL_OF_STEAM_MELTED.title": "Wall Of Steam",
+
+  "MELTED-CURSE_ATTUNEMENT_MELTED.description": "[gold]Draw[/gold] {DrawPlayable:diff()} playable cards and {DrawUnplayable:diff()} [gold]unplayable[/gold].",
+  "MELTED-CURSE_ATTUNEMENT_MELTED.title": "Curse Attunement",
+
+  "MELTED-CIRIZITE_WOUNDS_MELTED.description": "Deal {Damage:diff()} damage, then gain [gold]steam[/gold] equal to enemy's missing HP.",
+  "MELTED-CIRIZITE_WOUNDS_MELTED.title": "Cirizite Wounds", 
+
+  "MELTED-LOCOMOTOR_MOTION_MELTED.description": "At the start of your turn, gain {Steam:diff()} [gold]steam[/gold].",
+  "MELTED-LOCOMOTOR_MOTION_MELTED.title": "Locomotor Motion",
+
+  "MELTED-SPIKED_SKIN_MELTED.description": "Gain {Thorns:diff()} [gold]thorns[/gold].",
+  "MELTED-SPIKED_SKIN_MELTED.title": "Spiked Skin",
+
+  "MELTED-ROUGH_SIDE_MELTED.description": "Gain {RoughSidePower:diff()} [gold]thorns[/gold] this turn.",
+  "MELTED-ROUGH_SIDE_MELTED.title": "Rough Side", 
+
+  "MELTED-CIRIZITE_ENGRAVINGS_MELTED.description": "Whenever you draw this card, gain {CiriziteEngravingsPowerAB:diff()} [gold]Strength[/gold] and [gold]Dexterity[/gold] this turn.",
+  "MELTED-CIRIZITE_ENGRAVINGS_MELTED.title": "Cirizite Engravings",
+
+  "MELTED-COMPRESSION_MELTED.description": "Gain {Steam:diff()} [gold]steam[/gold].",
+  "MELTED-COMPRESSION_MELTED.title": "Compression",
+
+  "MELTED-ALLOYED_FISTS_MELTED.description": "Deal {Damage:diff()} damage.\nCosts {energyPrefix:energyIcons(1)} less for each [gold]Unplayable[/gold] card created this combat.",
+  "MELTED-ALLOYED_FISTS_MELTED.title": "Alloyed Fists",
+
+  "MELTED-ALTURUM_INVOCATION_MELTED.description": "Gain {Downside:diff()} [gold]Frail[/gold].\nApply {Power:diff()} [gold]Vulnerable[/gold] to ALL enemies.",
+  "MELTED-ALTURUM_INVOCATION_MELTED.title": "Alturum Invocation",
+
+  "MELTED-BAKKALA_INVOCATION_MELTED.description": "Gain {Downside:diff()} [gold]Weak[/gold] and {Power:diff()} [gold]Dexterity[/gold] this turn.",
+  "MELTED-BAKKALA_INVOCATION_MELTED.title": "Bakkala Invocation",
+
+  "MELTED-CAYARI_INVOCATION_MELTED.description": "Shuffle {Downside:diff()} [gold]Trauma[/gold] into your [gold]Draw pile[/gold].\nAdd [gold]Replay[/gold] to a random card in your [gold]Hand[/gold].",
+  "MELTED-CAYARI_INVOCATION_MELTED.title": "Cayari Invocation",
+
+  "MELTED-DOVOKA_INVOCATION_MELTED.description": "Lose {Downside:energyIcons()}.\nDraw {Draw:diff()} cards.",
+  "MELTED-DOVOKA_INVOCATION_MELTED.title": "Dovoka Invocation",
+
+  "MELTED-EOX_INVOCATION_MELTED.description": "Discard {Downside:diff()} card.\nGain {Energy:energyIcons()}.",
+  "MELTED-EOX_INVOCATION_MELTED.title": "Eox Invocation",
+
+  "MELTED-CURSED_GLIMPSE_MELTED.description": "[gold]Invoke Alturum[/gold] and [gold]Bakkala[/gold].\nNext card you play this turn is put on top of your [gold]Draw pile[/gold].",
+  "MELTED-CURSED_GLIMPSE_MELTED.title": "Cursed Glimpse"
+}

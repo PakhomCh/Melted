@@ -1,0 +1,50 @@
+[gd_scene load_steps=3 format=3 uid="uid://bksboo5xjmv6t"]
+
+[ext_resource type="Script" uid="uid://bnvdvhh1ykw2x" path="res://MeltedCode/UI/MeltedAttunementCounter.cs" id="1_acode"]
+[ext_resource type="Texture2D" uid="uid://hl5e112oxrwk" path="res://Melted/images/charui/attunement_charm.png" id="2_charm"]
+
+[node name="AttunementCharm" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1846.0
+offset_bottom = -987.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_acode")
+
+[node name="Texture" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_charm")
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="."]
+texture_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = 26.0
+offset_right = 9.0
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+theme_override_colors/font_color = Color(0.99215686, 0.9607843, 0.88235295, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.76862746)
+theme_override_colors/font_outline_color = Color(0.35686275, 0.32941177, 0.25882354, 1)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 2
+theme_override_constants/outline_size = 14
+theme_override_constants/shadow_outline_size = 16
+theme_override_font_sizes/font_size = 64
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
