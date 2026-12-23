@@ -17,7 +17,7 @@ public class Melted : PlaceholderCharacterModel
     public static readonly Color Color = new("c4ac6d");
 
     public override Color NameColor => Color;
-    public override CharacterGender Gender => CharacterGender.Neutral;
+    public override CharacterGender Gender => CharacterGender.Masculine;
     public override int StartingHp => 60;
     public override int BaseOrbSlotCount => 2;
     

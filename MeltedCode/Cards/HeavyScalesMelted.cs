@@ -10,6 +10,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
 using MegaCrit.Sts2.Core.Commands;
 using Melted.MeltedCode.Powers;
+using MegaCrit.Sts2.Core.HoverTips;
 // --------------------------------
 
 namespace Melted.MeltedCode.Cards
@@ -18,6 +19,7 @@ public class HeavyScalesMelted() : MeltedCard(2, CardType.Skill, CardRarity.Unco
 	{
 		protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(2)];
 		protected override void OnUpgrade() => this.DynamicVars.Cards.UpgradeValueBy(1);
+		protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<MoltenShellMelted>()];
 
 		protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
 		{

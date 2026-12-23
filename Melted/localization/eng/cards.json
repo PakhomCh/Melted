@@ -66,7 +66,7 @@
 	"MELTED-COMBUSTION_CHAMBER_MELTED.description": "Gain {Slots:diff()} orb slot.\n[gold]Melt[/gold] this card.",
 	"MELTED-COMBUSTION_CHAMBER_MELTED.title": "Combustion Chamber", 
 	  
-	"MELTED-CIRIZITE_SMITHING.description": "[gold]Evoke[/gold] your rightmost Orb.\n[gold]Attunement[/gold] {AttunementRequired:diff()}: Do it again, then [gold]Upgrade[/gold] ALL cards you have [gold]Cast[/gold] in your [gold]Hand[/gold].",
+	"MELTED-CIRIZITE_SMITHING.description": "[gold]Evoke[/gold] your rightmost Orb.\n[gold]Attunement[/gold] {AttunementRequired:diff()}: [gold]Channel[/gold] the Orb that was just [gold]Evoked[/gold].",
   	"MELTED-CIRIZITE_SMITHING.title": "Cirizite Smithing",
 
 	"MELTED-HORROR_OF_THE_LAMP_MELTED.description": "Attunement 12: Deal {Damage:diff()} damage.",
@@ -85,5 +85,11 @@
 	"MELTED-HEAVY_SCALES_MELTED.title": "Heavy Scales",
 
 	"MELTED-GRILL_MELTED.description": "[gold]Melt[/gold] a card.\nIf it was [gold]Unplayable[/gold], a random enemy loses {Damage:diff()} HP.",
-	"MELTED-GRILL_MELTED.title": "Grill"
+	"MELTED-GRILL_MELTED.title": "Grill",
+	      
+	"MELTED-HEAT_TREATMENT_MELTED.description": "Whenever you get a buff, deal {HeatTreatmentPower:diff()} damage to a random enemy.",
+	"MELTED-HEAT_TREATMENT_MELTED.title": "Heat Treatment",
+
+	"MELTED-MATTER_SMITHING_MELTED.description": "[gold]Evoke[/gold] all your Orbs, then channel them back.\n[gold]Attunement[/gold] {AttunementRequired:diff()}: [gold]Upgrade[/gold] ALL cards you have [gold]Cast[/gold] in your [gold]Hand[/gold].",
+	"MELTED-MATTER_SMITHING_MELTED.title": "Matter Smithing"
 }

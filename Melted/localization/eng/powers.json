@@ -1,6 +1,6 @@
 {
   "MELTED-STEAM_POWER.description": "a",
-  "MELTED-STEAM_POWER.smartDescription": "b",
+  "MELTED-STEAM_POWER.smartDescription": "When you get more [gold]Steam[/gold] than max HP, you lose all of it and gain a [gold]Molten Shell[/gold].",
   "MELTED-STEAM_POWER.title": "Steam",
 
   "MELTED-FRACTURED_HULL_POWER.description": "At the start of next turn, lose {FracturedHullPower:diff()} [gold]thorns[/gold].",
@@ -16,6 +16,10 @@
   "MELTED-CURSED_GLIMPSE_POWER.title": "Cursed Glimpse",
   
   "MELTED-CIRIZITE_SPEAR_POWER.description": "",
-  "MELTED-CIRIZITE_SPEAR_POWER.smartDescription": "All Cirizite Spears deal more damage{CiriziteSpearPower:diff()} to this enemy.",
-  "MELTED-CIRIZITE_SPEAR_POWER.title": "Cirizite Wound"
+  "MELTED-CIRIZITE_SPEAR_POWER.smartDescription": "All Cirizite Spears deal {Amount} more damage to this enemy.",
+  "MELTED-CIRIZITE_SPEAR_POWER.title": "Cirizite Wound",
+	      
+	"MELTED-HEAT_TREATMENT_POWER.description": "",
+	"MELTED-HEAT_TREATMENT_POWER.smartDescription": "Whenever you get a buff, deal {Amount} damage to a random enemy.",
+	"MELTED-HEAT_TREATMENT_POWER.title": "Heat Treatment"
 }
