@@ -12,14 +12,15 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Combat;
+using BaseLib.Utils;
+using MegaCrit.Sts2.Core.Models.CardPools;
 // --------------------------------
 
 namespace Melted.MeltedCode.Cards
 {
-
-    public class MoltenShellMelted() : MeltedCard(-1, CardType.Status, CardRarity.Status, TargetType.None)
+    [Pool(typeof(TokenCardPool))]
+    public class MoltenShellMelted() : MeltedCard(-1, CardType.Skill, CardRarity.Token, TargetType.None)
 	{
-		protected override HashSet<CardTag> CanonicalTags => [CardTag.None];
         public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Unplayable];
 		protected override IEnumerable<DynamicVar> CanonicalVars => [new BlockVar(5, ValueProp.Unpowered), new DamageVar(6, ValueProp.Unpowered)];
 		protected override void OnUpgrade() 

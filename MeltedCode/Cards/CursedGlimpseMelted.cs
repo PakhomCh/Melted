@@ -20,22 +20,22 @@ using Melted.MeltedCode.Orbs;
 namespace Melted.MeltedCode.Cards
 {
 	
-public class CursedGlimpseMelted() : MeltedCard(0, CardType.Skill, CardRarity.Basic, TargetType.Self)
+    public class CursedGlimpseMelted() : MeltedCard(1, CardType.Skill, CardRarity.Basic, TargetType.Self)
     {
+        protected override IEnumerable<DynamicVar> CanonicalVars => [new BlockVar(5, ValueProp.Move)];
+
         protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
         {
             //await PowerCmd.Apply<AlturumInvocationPower>(choiceContext, this.Owner.Creature, 1, this.Owner.Creature, this);
             //await PowerCmd.Apply<BakkalaInvocationPower>(choiceContext, this.Owner.Creature, 1, this.Owner.Creature, this);
-            await PowerCmd.Apply<CursedGlimpsePower>(choiceContext, this.Owner.Creature, 1, this.Owner.Creature, this);
-            
             await CreatureCmd.TriggerAnim(base.Owner.Creature, "Cast", base.Owner.Character.CastAnimDelay);
-            await OrbCmd.Channel<MoltenOrb>(choiceContext, this.Owner);
-            
+            await CreatureCmd.GainBlock(this.Owner.Creature, this.DynamicVars.Block, cardPlay);
+            await PowerCmd.Apply<CursedGlimpsePower>(choiceContext, this.Owner.Creature, 1, this.Owner.Creature, this);
         }
 
         protected override void OnUpgrade()
         {
-            CardCmd.ApplyKeyword(this, CardKeyword.Retain);
+            this.DynamicVars.Block.UpgradeValueBy(3);
         }
     }
 }

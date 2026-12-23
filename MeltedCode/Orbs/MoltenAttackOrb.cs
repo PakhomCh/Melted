@@ -15,11 +15,13 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 
 namespace Melted.MeltedCode.Orbs
 {
-    public class MoltenOrb : CustomOrbModel
+    public class MoltenAttackOrb : CustomOrbModel
     {
         // I prob need this
         // public override string? CustomIconPath => "res://MyMod/images/orbs/poison_orb.png";
         public override bool IncludeInRandomPool => false;
+
+        protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<CiriziteSpearMelted>()];
 
         // Reuse Dark Orb sounds - practical use of overrides
         public override string? CustomPassiveSfx => "event:/sfx/characters/defect/defect_dark_passive";
@@ -49,7 +51,7 @@ namespace Melted.MeltedCode.Orbs
 
         public override Color DarkenedColor => new Color("9001d3");
 
-        public override decimal PassiveVal => ModifyOrbValue(10m);
+        public override decimal PassiveVal => ModifyOrbValue(ModifyOrbValue(ModifyOrbValue(ModifyOrbValue(ModifyOrbValue(10m)))));
 
         public override decimal EvokeVal => _evokeVal;
 
@@ -68,7 +70,7 @@ namespace Melted.MeltedCode.Orbs
         {
             await CardPileCmd.AddGeneratedCardToCombat(base.CombatState.CreateCard<CiriziteSpearMelted>(base.Owner), PileType.Hand, base.Owner);
             await Cmd.Wait(0.5f);
-            return (IEnumerable<Creature>) this.Owner.Creature;
+            return [this.Owner.Creature];
         }
     }
 }

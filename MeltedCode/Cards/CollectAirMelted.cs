@@ -13,17 +13,18 @@ using Melted.MeltedCode.Powers;
 using Melted.MeltedCode.Utils;
 using MegaCrit.Sts2.Core.Commands.Builders;
 using MegaCrit.Sts2.Core.Entities.Creatures;
+using MegaCrit.Sts2.Core.Models.Powers;
 // --------------------------------
 
 namespace Melted.MeltedCode.Cards
 {
 	
-    public class CollectAirMelted() : MeltedAttunableCard(1, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy)
+    public class CollectAirMelted() : MeltedAttunableCard(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
 	{
-		protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8, ValueProp.Move), new AttunementCurrentVar(0), new AttunementRequiredVar(2)];
+		protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8, ValueProp.Move), new PowerVar<FocusPower>(1), new AttunementCurrentVar(0), new AttunementRequiredVar(2)];
 		protected override void OnUpgrade()
         {
-            this.DynamicVars.Damage.UpgradeValueBy(2);
+            this.DynamicVars.Damage.UpgradeValueBy(3);
         }
 
 		protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
@@ -38,8 +39,7 @@ namespace Melted.MeltedCode.Cards
 
             if (await AttunementHelper.TrySpendFullCharge(choiceContext, this, this))
             {
-                MainFile.Logger.Info("Attuned card played.");
-                await PowerCmd.Apply<SteamPower>(choiceContext, this.Owner.Creature, attackCommand.Results.SelectMany((List<DamageResult> r) => r).Sum((DamageResult r) => r.TotalDamage + r.OverkillDamage) * 2, this.Owner.Creature, this);
+                await PowerCmd.Apply<FocusPower>(choiceContext, this.Owner.Creature, this.DynamicVars["FocusPower"].BaseValue, this.Owner.Creature, this);
             }
         }
 	}

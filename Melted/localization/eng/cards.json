@@ -1,59 +1,89 @@
 {
   
-  "MELTED-STRIKE_MELTED.description": "Deal {Damage:diff()} damage.",
-  "MELTED-STRIKE_MELTED.title": "Strike",
+	"MELTED-STRIKE_MELTED.description": "Deal {Damage:diff()} damage.",
+	"MELTED-STRIKE_MELTED.title": "Strike",
 
-  "MELTED-DEFEND_MELTED.description": "Gain {Block:diff()} [gold]block[/gold].",
-  "MELTED-DEFEND_MELTED.title": "Defend",
+	"MELTED-DEFEND_MELTED.description": "Gain {Block:diff()} [gold]block[/gold].",
+	"MELTED-DEFEND_MELTED.title": "Defend",
 
-  "MELTED-MOLTEN_SHELL_MELTED.description": "At the end of turn, if this card is in your [gold]hand[/gold], gain {Block:diff()} [gold]block[/gold] and deal {Damage:diff()} damage to a random enemy.",
-  "MELTED-MOLTEN_SHELL_MELTED.title": "Molten Shell",
+	"MELTED-MOLTEN_SHELL_MELTED.description": "At the end of turn, if this card is in your [gold]hand[/gold], gain {Block:diff()} [gold]block[/gold] and deal {Damage:diff()} damage to a random enemy.",
+	"MELTED-MOLTEN_SHELL_MELTED.title": "Molten Shell",
 
-  "MELTED-COLLECT_AIR_MELTED.description": "Deal {Damage:diff()} damage.\n[gold]Attunement[/gold] {AttunementRequired:diff()}: Gain twice that much [gold]steam[/gold].",
-  "MELTED-COLLECT_AIR_MELTED.title": "Collect Air", 
+	"MELTED-COLLECT_AIR_MELTED.description": "Deal {Damage:diff()} damage.\n[gold]Attunement[/gold] {AttunementRequired:diff()}: Gain {FocusPower:diff()} [gold]Focus[/gold].",
+	"MELTED-COLLECT_AIR_MELTED.title": "Collect Air", 
 
-  "MELTED-FRACTURED_HULL_MELTED.description": "Gain {Block:diff()} [gold]block[/gold].\nGain {FracturedHullPower:diff()} [gold]thorns[/gold] this turn.",
-  "MELTED-FRACTURED_HULL_MELTED.title": "Fractured Hull",
+	"MELTED-FRACTURED_HULL_MELTED.description": "Gain {Block:diff()} [gold]block[/gold].\nGain {FracturedHullPower:diff()} [gold]thorns[/gold] this turn.",
+	"MELTED-FRACTURED_HULL_MELTED.title": "Fractured Hull",
 
-  "MELTED-STEAMING_AIR_MELTED.description": "Deal {Damage:diff()} damage to ALL enemies.\nGain {Steam:diff()} [gold]steam[/gold].",
-  "MELTED-STEAMING_AIR_MELTED.title": "Steaming Air",
+	"MELTED-STEAMING_AIR_MELTED.description": "Deal {Damage:diff()} damage to ALL enemies.\nGain {Steam:diff()} [gold]steam[/gold].",
+	"MELTED-STEAMING_AIR_MELTED.title": "Steaming Air",
 
-  "MELTED-MERGED_PLATING_MELTED.description": "Gain {Block:diff()} [gold]block[/gold].\nDraw an [gold]unplayable[/gold] card.",
-  "MELTED-MERGED_PLATING_MELTED.title": "Merged Plating",
+	"MELTED-MERGED_PLATING_MELTED.description": "Gain {Block:diff()} [gold]block[/gold].\nDraw an [gold]unplayable[/gold] card.",
+	"MELTED-MERGED_PLATING_MELTED.title": "Merged Plating",
 
-  "MELTED-MELTING_TOUCH_MELTED.description": "Deal {Damage:diff()} damage.\nDraw an [gold]unplayable[/gold] card.",
-  "MELTED-MELTING_TOUCH_MELTED.title": "Melting Touch",
+	"MELTED-MELTING_TOUCH_MELTED.description": "Deal {Damage:diff()} damage.\nDraw an [gold]unplayable[/gold] card.",
+	"MELTED-MELTING_TOUCH_MELTED.title": "Melting Touch",
 
-	"MELTED-WALL_OF_STEAM_MELTED.description": "Gain {Block:diff()} [gold]block[/gold], then gain twice that much [gold]steam[/gold].",
-  "MELTED-WALL_OF_STEAM_MELTED.title": "Wall Of Steam",
+		"MELTED-WALL_OF_STEAM_MELTED.description": "Gain {Block:diff()} [gold]block[/gold], then gain twice that much [gold]steam[/gold].",
+	"MELTED-WALL_OF_STEAM_MELTED.title": "Wall Of Steam",
 
-  "MELTED-CURSE_ATTUNEMENT_MELTED.description": "[gold]Draw[/gold] {DrawPlayable:diff()} playable cards and {DrawUnplayable:diff()} [gold]unplayable[/gold].",
-  "MELTED-CURSE_ATTUNEMENT_MELTED.title": "Curse Attunement",
+	"MELTED-CURSE_ATTUNEMENT_MELTED.description": "[gold]Draw[/gold] {DrawPlayable:diff()} playable cards and {DrawUnplayable:diff()} [gold]unplayable[/gold].",
+	"MELTED-CURSE_ATTUNEMENT_MELTED.title": "Curse Attunement",
 
-  "MELTED-CIRIZITE_WOUNDS_MELTED.description": "Deal {Damage:diff()} damage, then gain [gold]steam[/gold] equal to enemy's missing HP.",
-  "MELTED-CIRIZITE_WOUNDS_MELTED.title": "Cirizite Wounds", 
+	"MELTED-CIRIZITE_WOUNDS_MELTED.description": "Deal {Damage:diff()} damage, then gain [gold]steam[/gold] equal to enemy's missing HP.",
+	"MELTED-CIRIZITE_WOUNDS_MELTED.title": "Cirizite Wounds", 
 
-  "MELTED-LOCOMOTOR_MOTION_MELTED.description": "At the start of your turn, gain {Steam:diff()} [gold]steam[/gold].",
-  "MELTED-LOCOMOTOR_MOTION_MELTED.title": "Locomotor Motion",
+	"MELTED-LOCOMOTOR_MOTION_MELTED.description": "At the start of your turn, gain {Steam:diff()} [gold]steam[/gold].",
+	"MELTED-LOCOMOTOR_MOTION_MELTED.title": "Locomotor Motion",
 
-  "MELTED-SPIKED_SKIN_MELTED.description": "Gain {Thorns:diff()} [gold]thorns[/gold].",
-  "MELTED-SPIKED_SKIN_MELTED.title": "Spiked Skin",
+	"MELTED-SPIKED_SKIN_MELTED.description": "Gain {Thorns:diff()} [gold]thorns[/gold].",
+	"MELTED-SPIKED_SKIN_MELTED.title": "Spiked Skin",
 
-  "MELTED-ROUGH_SIDE_MELTED.description": "Gain {RoughSidePower:diff()} [gold]thorns[/gold] this turn.",
-  "MELTED-ROUGH_SIDE_MELTED.title": "Rough Side", 
+	"MELTED-ROUGH_SIDE_MELTED.description": "Gain {RoughSidePower:diff()} [gold]thorns[/gold] this turn.",
+	"MELTED-ROUGH_SIDE_MELTED.title": "Rough Side", 
 
-  "MELTED-CIRIZITE_ENGRAVINGS_MELTED.description": "Whenever you draw this card, gain {CiriziteEngravingsPowerAB:diff()} [gold]Strength[/gold] and [gold]Dexterity[/gold] this turn.",
-  "MELTED-CIRIZITE_ENGRAVINGS_MELTED.title": "Cirizite Engravings",
+	"MELTED-CIRIZITE_ENGRAVINGS_MELTED.description": "Whenever you draw this card, gain {CiriziteEngravingsPowerAB:diff()} [gold]Strength[/gold] and [gold]Dexterity[/gold] this turn.",
+	"MELTED-CIRIZITE_ENGRAVINGS_MELTED.title": "Cirizite Engravings",
 
-  "MELTED-COMPRESSION_MELTED.description": "Gain {Steam:diff()} [gold]steam[/gold].",
-  "MELTED-COMPRESSION_MELTED.title": "Compression",
+	"MELTED-COMPRESSION_MELTED.description": "Gain {Steam:diff()} [gold]steam[/gold].",
+	"MELTED-COMPRESSION_MELTED.title": "Compression",
 
-  "MELTED-ALLOYED_FISTS_MELTED.description": "Deal {Damage:diff()} damage.\nCosts {energyPrefix:energyIcons(1)} less for each [gold]Unplayable[/gold] card created this combat.",
-  "MELTED-ALLOYED_FISTS_MELTED.title": "Alloyed Fists",
+	"MELTED-ALLOYED_FISTS_MELTED.description": "Deal {Damage:diff()} damage.\nCosts {energyPrefix:energyIcons(1)} less for each [gold]Unplayable[/gold] card created this combat.",
+	"MELTED-ALLOYED_FISTS_MELTED.title": "Alloyed Fists",
 
-  "MELTED-CURSED_GLIMPSE_MELTED.description": "[gold]Invoke Alturum[/gold] and [gold]Bakkala[/gold].\nNext card you play this turn is put on top of your [gold]Draw pile[/gold].",
-  "MELTED-CURSED_GLIMPSE_MELTED.title": "Cursed Glimpse", 
-    
-  "MELTED-CIRIZITE_SPEAR_MELTED.description": "",
-  "MELTED-CIRIZITE_SPEAR_MELTED.title": "CiriziteSpearMelted"
+	"MELTED-CURSED_GLIMPSE_MELTED.description": "Gain {Block:diff()} [gold]Block[/gold].\n[gold]Melt[/gold] the next card you play this turn.",
+	"MELTED-CURSED_GLIMPSE_MELTED.title": "Cursed Glimpse", 
+		
+	"MELTED-CIRIZITE_SPEAR_MELTED.description": "Deal {Damage:diff()} damage.\nIncrease the damage ALL Cirizite Spear cards deal to this enemy by {DamageIncrease:diff()}.",
+	"MELTED-CIRIZITE_SPEAR_MELTED.title": "Cirizite Spear",
+
+	"MELTED-CIRIZITE_PLATES_MELTED.description": "Gain {Plating:diff()} [gold]Plating[/gold].",
+	"MELTED-CIRIZITE_PLATES_MELTED.title": "Cirizite Plates",
+		
+	"MELTED-CIRIZITE_LANTERN_MELTED.description": "Gain {Block:diff()} [gold]Block[/gold].\nApply {WeakPower:diff()} [gold]Weak[/gold].",
+	"MELTED-CIRIZITE_LANTERN_MELTED.title": "Cirizite Lantern",
+
+	"MELTED-COMBUSTION_CHAMBER_MELTED.description": "Gain {Slots:diff()} orb slot.\n[gold]Melt[/gold] this card.",
+	"MELTED-COMBUSTION_CHAMBER_MELTED.title": "Combustion Chamber", 
+	  
+	"MELTED-CIRIZITE_SMITHING.description": "[gold]Evoke[/gold] your rightmost Orb.\n[gold]Attunement[/gold] {AttunementRequired:diff()}: Do it again, then [gold]Upgrade[/gold] ALL cards you have [gold]Cast[/gold] in your [gold]Hand[/gold].",
+  	"MELTED-CIRIZITE_SMITHING.title": "Cirizite Smithing",
+
+	"MELTED-HORROR_OF_THE_LAMP_MELTED.description": "Attunement 12: Deal {Damage:diff()} damage.",
+  	"MELTED-HORROR_OF_THE_LAMP_MELTED.title": "Horror Of The Lamp",
+
+	"MELTED-TEMPTATION_MELTED.description": "Deal {Damage:diff()} damage.\n[gold]Attunement[/gold] {AttunementRequired:diff()}: [gold]Exhaust[/gold].",
+	"MELTED-TEMPTATION_MELTED.title": "Temptation",
+	
+	"MELTED-MELTING_POINT_MELTED.description": "Gain {Block:diff()} [gold]Block[/gold].\n[gold]Melt[/gold] this card.",
+	"MELTED-MELTING_POINT_MELTED.title": "Melting Point",
+
+	"MELTED-WHEEZING_WHISPER_MELTED.description": "Deal {Damage:diff()} damage.\n[gold]Attunement[/gold] {AttunementRequired:diff()}: Draw {Cards:diff()} card.",
+	"MELTED-WHEEZING_WHISPER_MELTED.title": "Wheezing Whisper",
+
+	"MELTED-HEAVY_SCALES_MELTED.description": "Add {Cards:diff()} [gold]Molten Shells[/gold] to your [gold]Hand[/gold].\n[gold]Exhaust[/gold].",
+	"MELTED-HEAVY_SCALES_MELTED.title": "Heavy Scales",
+
+	"MELTED-GRILL_MELTED.description": "[gold]Melt[/gold] a card.\nIf it was [gold]Unplayable[/gold], a random enemy loses {Damage:diff()} HP.",
+	"MELTED-GRILL_MELTED.title": "Grill"
 }

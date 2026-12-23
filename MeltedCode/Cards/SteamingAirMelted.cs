@@ -15,7 +15,7 @@ using Melted.MeltedCode.Powers;
 namespace Melted.MeltedCode.Cards
 {
 
-public class SteamingAirMelted() : MeltedCard(1, CardType.Attack, CardRarity.Common, TargetType.AllEnemies)
+    public class SteamingAirMelted() : MeltedCard(1, CardType.Attack, CardRarity.Common, TargetType.AllEnemies)
 	{
 		protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8, ValueProp.Move), new DynamicVar("Steam", 8)];
 		protected override void OnUpgrade()

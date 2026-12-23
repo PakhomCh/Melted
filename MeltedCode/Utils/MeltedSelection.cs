@@ -8,6 +8,6 @@ namespace Melted.MeltedCode.Utils
 {
     public static class MeltedSelection
     {
-        public static LocString ToInvoke => new("card_selection", $"{MainFile.ModPrefix}-TO_INVOKE");
+        public static LocString ToMelt => new("card_selection", $"{MainFile.ModPrefix}-TO_MELT");
     }
 }

@@ -2,20 +2,22 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Commands.Builders;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Models.CardPools;
 using MegaCrit.Sts2.Core.ValueProps;
 using Melted.MeltedCode.Powers;
 using Melted.MeltedCode.Utils;
 
 namespace Melted.MeltedCode.Cards
 {
-    
-public class CiriziteSpearMelted() : MeltedAttunableCard(0, CardType.Attack, CardRarity.Token, TargetType.AnyEnemy)
+    [Pool(typeof(TokenCardPool))]
+    public class CiriziteSpearMelted() : MeltedCard(0, CardType.Attack, CardRarity.Token, TargetType.AnyEnemy)
 	{
 		protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(7, ValueProp.Move), new DynamicVar("DamageIncrease", 4)];
 		protected override void OnUpgrade()

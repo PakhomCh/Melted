@@ -19,18 +19,20 @@ public class Melted : PlaceholderCharacterModel
     public override Color NameColor => Color;
     public override CharacterGender Gender => CharacterGender.Neutral;
     public override int StartingHp => 60;
+    public override int BaseOrbSlotCount => 2;
     
     public override IEnumerable<CardModel> StartingDeck => [
         ModelDb.Card<StrikeMelted>(),
         ModelDb.Card<StrikeMelted>(),
         ModelDb.Card<StrikeMelted>(),
         ModelDb.Card<StrikeMelted>(),
+        ModelDb.Card<StrikeMelted>(),
         ModelDb.Card<DefendMelted>(),
         ModelDb.Card<DefendMelted>(),
         ModelDb.Card<DefendMelted>(),
         ModelDb.Card<DefendMelted>(),
-        ModelDb.Card<CursedGlimpseMelted>(),
-        ModelDb.Card<CollectAirMelted>()
+        ModelDb.Card<CiriziteSmithing>(),
+        ModelDb.Card<CursedGlimpseMelted>()
     ];
 
     public override IReadOnlyList<RelicModel> StartingRelics =>
